@@ -8284,7 +8284,7 @@
 			(justify left mirror)
 		)
 	)
-	(gr_text "MUSEUM.COMPUTER/RE/AGAT-DSK-HUB"
+	(gr_text "MUSEUM.COMPUTER/RE/AGAT-DISK-HUB"
 		(at 99.67 117.26 270)
 		(layer "B.SilkS" knockout)
 		(uuid "06c91ad8-b8f5-454c-8835-693d51864807")
