@@ -6911,7 +6911,7 @@
 		(uuid "a0aec957-3c39-4d20-b544-678f3fcdad2b")
 		(effects
 			(font
-				(face "Agat-7 7x8px")
+				(face "Agat-7-128 7x8px")
 				(size 1 1.42)
 				(thickness 0.15)
 			)
@@ -7010,7 +7010,7 @@
 		(uuid "73ca8e8d-838c-4511-b37f-b5e3f3f694f5")
 		(effects
 			(font
-				(face "Agat-7 7x8px")
+				(face "Agat-7-128 7x8px")
 				(size 1 1.42)
 				(thickness 0.15)
 			)
@@ -7126,7 +7126,7 @@
 		(uuid "25d723eb-50b5-4022-9608-14b4a2d0faf1")
 		(effects
 			(font
-				(face "Agat-7 7x8px")
+				(face "Agat-7-128 7x8px")
 				(size 1 1.42)
 				(thickness 0.15)
 			)
