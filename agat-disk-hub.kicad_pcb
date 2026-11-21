@@ -7419,7 +7419,7 @@
 			)
 		)
 	)
-	(gr_text "V1"
+	(gr_text "V2"
 		(at 97.88 99.47 90)
 		(layer "F.SilkS" knockout)
 		(uuid "94010717-87ff-4579-8488-c354f8ab5c30")

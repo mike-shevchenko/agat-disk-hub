@@ -6,8 +6,8 @@
 	(paper "A5" portrait)
 	(title_block
 		(title "AGAT-DISK-HUB")
-		(date "2026-10-08")
-		(rev "V1")
+		(date "2026-11-21")
+		(rev "V2")
 		(company "КИБЕР‐МУЗЕЙ, МУРОМ, Михаил Шевченко, http://museum.computer/re/agat-disk-hub")
 		(comment 2 "- Подключение КНГМД - штатным кабелем, либо шлейфом с СНП34‐30 на IDC‐20.")
 		(comment 3 "- Назначение дисководов 1‐м/2‐м можно выполнить джамперами либо тумблерами.")
