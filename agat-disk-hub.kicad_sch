@@ -6,7 +6,7 @@
 	(paper "A5" portrait)
 	(title_block
 		(title "AGAT-DISK-HUB")
-		(date "2026-11-21")
+		(date "2026-11-28")
 		(rev "V2")
 		(company "КИБЕР‐МУЗЕЙ, МУРОМ, Михаил Шевченко, http://museum.computer/re/agat-disk-hub")
 		(comment 2 "- Подключение КНГМД - штатным кабелем, либо шлейфом с СНП34‐30 на IDC‐20.")
@@ -8107,6 +8107,12 @@
 		(uuid "50067647-5510-4013-99e5-2f22407f74a8")
 	)
 	(junction
+		(at 96.52 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5e738517-429f-42dd-81ab-6b1e388ed43a")
+	)
+	(junction
 		(at 109.22 158.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8377,10 +8383,6 @@
 	(no_connect
 		(at 24.13 36.83)
 		(uuid "c4a99b62-289f-4abc-bdee-91f316a5829d")
-	)
-	(no_connect
-		(at 99.06 144.78)
-		(uuid "dfb658bb-2c99-4907-9d2c-2b3f85a281a6")
 	)
 	(no_connect
 		(at 44.45 36.83)
@@ -8696,7 +8698,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 139.7) (xy 96.52 144.78)
+			(xy 96.52 137.16) (xy 96.52 144.78)
 		)
 		(stroke
 			(width 0)
@@ -8883,6 +8885,16 @@
 			(type default)
 		)
 		(uuid "2dcddfa5-0b4b-419d-ac11-f20f7a30eeb7")
+	)
+	(wire
+		(pts
+			(xy 96.52 144.78) (xy 99.06 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ece27f2-5702-4c6b-9c4b-7bf6b4f4b3b9")
 	)
 	(polyline
 		(pts
@@ -11775,7 +11787,7 @@
 		(uuid "fe97aa8c-d486-406a-bc21-92244322a1c0")
 	)
 	(label "J3.DE"
-		(at 96.52 139.7 270)
+		(at 96.52 137.16 270)
 		(effects
 			(font
 				(size 1.27 1.27)
