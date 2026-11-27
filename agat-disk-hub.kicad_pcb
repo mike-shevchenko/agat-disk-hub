@@ -1278,12 +1278,6 @@
 		(path "/69f2b7cb-0641-47ba-8dd8-388c0a4bef3f")
 		(sheetname "/")
 		(sheetfile "agat-disk-hub.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1348,7 +1342,7 @@
 			(layer "F.Fab")
 			(uuid "9a120f76-ae8d-4b52-b44c-0ca205a39687")
 		)
-		(fp_text user "R1"
+		(fp_text user "680"
 			(at 5.08 0 0)
 			(unlocked yes)
 			(layer "F.SilkS")
