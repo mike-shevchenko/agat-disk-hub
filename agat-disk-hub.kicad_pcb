@@ -1225,7 +1225,7 @@
 				)
 			)
 		)
-		(property "Value" "680R"
+		(property "Value" "620R"
 			(at 5.08 2.37 0)
 			(layer "F.Fab")
 			(uuid "9a449a8f-5fbe-4614-8226-77f0e9931792")
@@ -1342,11 +1342,11 @@
 			(layer "F.Fab")
 			(uuid "9a120f76-ae8d-4b52-b44c-0ca205a39687")
 		)
-		(fp_text user "680"
+		(fp_text user "${VALUE}"
 			(at 5.08 0 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "9c11d893-d943-4f67-894c-28c765f756b9")
+			(uuid "a3ca161f-c276-4fb5-9d60-f2cea073c643")
 			(effects
 				(font
 					(size 1.27 1.27)

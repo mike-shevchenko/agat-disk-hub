@@ -13157,7 +13157,7 @@
 				)
 			)
 		)
-		(property "Value" "680R"
+		(property "Value" "620R"
 			(at 43.18 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
