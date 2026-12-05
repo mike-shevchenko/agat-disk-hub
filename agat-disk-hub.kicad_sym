@@ -36,7 +36,7 @@
 			)
 		)
 		(property "Footprint" "agat-disk-hub:Eltra-26F"
-			(at -15.24 -8.89 0)
+			(at -17.526 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -58,7 +58,7 @@
 			)
 		)
 		(property "Description" "Agat-7 floppy drive connector - cable part"
-			(at -15.24 -8.89 0)
+			(at -8.382 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -862,10 +862,10 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin no_connect line
 				(at 5.08 -10.16 90)
 				(length 5.08)
-				(name "N/U"
+				(name "~"
 					(effects
 						(font
 							(size 1 1)
@@ -1747,10 +1747,10 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin no_connect line
 				(at 5.08 -10.16 90)
 				(length 5.08)
-				(name "N/U"
+				(name "~"
 					(effects
 						(font
 							(size 1 1)
