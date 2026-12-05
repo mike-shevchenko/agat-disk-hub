@@ -8,10 +8,10 @@
 	)
 	(paper "A5" portrait)
 	(title_block
-		(title "AGAT DISK HUB")
-		(date "2026-09")
-		(rev "V1")
-		(company "КИБЕР-МУЗЕЙ, МУРОМ - Михаил Шевченко - mike.shevchenko@gmail.com")
+		(title "AGAT-DISK-HUB")
+		(date "2026-12-05")
+		(rev "V2")
+		(company "КИБЕР-МУЗЕЙ, МУРОМ, Михаил Шевченко, http://museum.computer/re/agat-disk-hub")
 	)
 	(layers
 		(0 "F.Cu" signal)
