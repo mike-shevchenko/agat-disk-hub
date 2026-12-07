@@ -2,11 +2,15 @@
 
 KiCad project of an adapter PCB for connecting up to 3 140K floppy drives to Agat and Apple2 computers.
 
+Firmware author - Mike Shevchenko, [Cyber-museum, Murom](https://museum.computer)
+
 KiCad-проект платы-переходника для подключения до 3-х дисководов 140К к компьтютерам Агат и Apple2.
 
 Шрифт Агата, использованный для текстов на передней маске платы - "Agat-7-128 7x8px", в [GitHub-проекте ретро-шрифтов](https://github.com/mike-shevchenko/retro-tools/tree/master/fonts)
 
 Фото платы и материалы для производства - в разделе [Releases](https://github.com/mike-shevchenko/agat-disk-hub/releases)
+
+Автор проекта - Михаил Шевченко, [Кибер-музей, Муром](https://museum.computer)
 
 ---------------------------------------------------------------------------------------------------
 ## Использование платы
